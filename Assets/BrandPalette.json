@@ -1,0 +1,20 @@
+{
+  "name": "Pocket Green",
+  "vivid": "#19D65D",
+  "onVivid": "#06391C",
+  "accessible": "#087B32",
+  "paper": "#F7FCF8",
+  "mint": "#EAFBEF",
+  "ink": "#123A25",
+  "muted": "#566B5D",
+  "border": "#D1E8D8",
+  "footer": "#052D17",
+  "iconTop": "#46F066",
+  "iconBottom": "#0CC640",
+  "iconPocket": "#0FA443",
+  "iconPaperBack": "#BCF7CB",
+  "iconPaper": "#F7FFF9",
+  "iconPaperInk": "#087B32",
+  "iconRim": "#82F3A4",
+  "iconGlyph": "#F1FFF5"
+}
